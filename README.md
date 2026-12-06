@@ -1,6 +1,6 @@
 # Joffray Braga
 
-Java/JEE tech lead moving into LLM agent systems: orchestration, evaluation, guardrails, token cost and local inference.
+Software engineer and Java/JEE tech lead. I build LLM agent systems: orchestration, evaluation, guardrails, token cost and local inference.
 
 Clermont-Ferrand, France. Remote.
 
@@ -33,4 +33,4 @@ In progress: an evaluated RAG project, built eval-first.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/joffray-braga-a9ba0bb3) · [jo@jbraga.fr](mailto:jo@jbraga.fr)
+[LinkedIn](https://www.linkedin.com/in/joffray-braga-a9ba0bb3) · [joffraybraga@gmail.com](mailto:joffraybraga@gmail.com)
