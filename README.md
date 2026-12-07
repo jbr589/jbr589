@@ -10,7 +10,7 @@ The four public repositories are one line of work seen from different sides: how
 
 - **Compiler and orchestrator.** [`magcc`](https://github.com/jbr589/magcc) lets you define an agentic setup once (agents, model tiers, commands, hooks, guardrails) and compiles it to Claude Code, opencode and pi, stating what each target cannot express. [`jbr-orchestrator`](https://github.com/jbr589/jbr-orchestrator) is a real multi-agent orchestration setup built with it, published to be forked rather than used as is.
 - **Local inference.** [`jbr-inference`](https://github.com/jbr589/jbr-inference) puts one OpenAI-compatible API in front of GPU (llama.cpp) and NPU (OpenVINO) backends, so a client does not care where a model runs.
-- **A model, measured.** [`pokerlm`](https://github.com/jbr589/pokerlm) is a small poker language model, a transformer written from scratch, with its data pipeline, probes and an evaluation bench. Poker is the pretext: a formal language where what the model learned can be checked mechanically, including the result that it learned the structure of the game and still plays worse than a trivial baseline: a learning project, started from the bottom on purpose to measure the room for progress.
+- **A model, measured.** [`pokerlm`](https://github.com/jbr589/pokerlm) is a small poker language model, a transformer written from scratch, with its data pipeline, probes and an evaluation bench. Poker is the pretext: a formal language where what the model learned can be checked mechanically, including where it falls short: it learned the structure of the game and beats an always-fold agent head to head (+70.6 BB/100), yet on a bench of 52 handwritten situations it picks the expected action less often than that same agent would (14/52 vs 16/52). It has also been played against Claude models, with confidence intervals and the raw logs published.
 
 In progress: an evaluated RAG project, built eval-first.
 
@@ -21,7 +21,7 @@ In progress: an evaluated RAG project, built eval-first.
 | [`magcc`](https://github.com/jbr589/magcc) | Define an agentic setup once, compile it to Claude Code, opencode and pi | v0.1.1 | [![npm](https://img.shields.io/npm/v/@jbr589/magcc)](https://www.npmjs.com/package/@jbr589/magcc) |
 | [`jbr-orchestrator`](https://github.com/jbr589/jbr-orchestrator) | Multi-agent orchestration setup, compiled by magcc; meant to be forked | v0.1.1 | |
 | [`jbr-inference`](https://github.com/jbr589/jbr-inference) | Local inference service, OpenAI-compatible API over GPU and NPU backends | v0.1.3 | [![PyPI](https://img.shields.io/pypi/v/jbr-inference)](https://pypi.org/project/jbr-inference/) |
-| [`pokerlm`](https://github.com/jbr589/pokerlm) | Small poker language model from scratch, with data pipeline, probes and evaluation bench | v0.1.0 | [![PyPI](https://img.shields.io/pypi/v/pokerlm)](https://pypi.org/project/pokerlm/) |
+| [`pokerlm`](https://github.com/jbr589/pokerlm) | Small poker language model from scratch, with data pipeline, probes and evaluation bench | v0.1.1 | [![PyPI](https://img.shields.io/pypi/v/pokerlm)](https://pypi.org/project/pokerlm/) |
 
 ## How I work
 
