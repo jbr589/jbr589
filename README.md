@@ -16,12 +16,12 @@ In progress: an evaluated RAG project, built eval-first.
 
 ## Projects
 
-| Project | What it is | Status | Package |
+| Project | What it is | Status | Get it |
 |---|---|---|---|
 | [`magcc`](https://github.com/jbr589/magcc) | Define an agentic setup once, compile it to Claude Code, opencode and pi | v0.1.1 | [![npm](https://img.shields.io/npm/v/@jbr589/magcc)](https://www.npmjs.com/package/@jbr589/magcc) |
-| [`jbr-orchestrator`](https://github.com/jbr589/jbr-orchestrator) | Multi-agent orchestration setup, compiled by magcc; meant to be forked | v0.1.1 | |
+| [`jbr-orchestrator`](https://github.com/jbr589/jbr-orchestrator) | Multi-agent orchestration setup, compiled by magcc; meant to be forked | v0.1.1 | [![release](https://img.shields.io/github/v/release/jbr589/jbr-orchestrator)](https://github.com/jbr589/jbr-orchestrator/releases/latest) |
 | [`jbr-inference`](https://github.com/jbr589/jbr-inference) | Local inference service, OpenAI-compatible API over GPU and NPU backends | v0.1.3 | [![PyPI](https://img.shields.io/pypi/v/jbr-inference)](https://pypi.org/project/jbr-inference/) |
-| [`pokerlm`](https://github.com/jbr589/pokerlm) | Small poker language model from scratch, with data pipeline, probes and evaluation bench | v0.1.1 | [![PyPI](https://img.shields.io/pypi/v/pokerlm)](https://pypi.org/project/pokerlm/) |
+| [`pokerlm`](https://github.com/jbr589/pokerlm) | Small poker language model from scratch, with data pipeline, probes and evaluation bench | v0.1.2 | [![PyPI](https://img.shields.io/pypi/v/pokerlm)](https://pypi.org/project/pokerlm/) |
 
 ## How I work
 
